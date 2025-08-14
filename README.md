@@ -202,7 +202,7 @@ copies or substantial portions of the Software.
 
 ## 🤝 Contributing
 
-This is a student project, but contributions and improvements are welcome! 
+This is a student project, but contributions and improvements are welcome!
 
 ### How to Contribute
 
@@ -218,19 +218,10 @@ This is a student project, but contributions and improvements are welcome!
 - Comment your code appropriately
 - Test new features before submitting
 
-## 📧 Contact
+## 👥 Authors
 
-**Project Maintainer:** Mallory Scotton  
-**Email:** [mscotton.pro@gmail.com](mailto:mscotton.pro@gmail.com)
-
-**Project Contributors:**
-- Mallory Scotton - [mallory.scotton@epitech.eu](mailto:mallory.scotton@epitech.eu)
-- Hugo Cathelain - [hugo.cathelain@epitech.eu](mailto:hugo.cathelain@epitech.eu)
-
-**Project Information:**
-- **Institution:** Epitech
-- **Year:** 2024
-- **Course:** B-MUL-200 (Multimedia Programming)
+- **Mallory Scotton** - *Lead Developer*
+- **Hugo Cathelain** - *Core Developer*
 
 ---
 
